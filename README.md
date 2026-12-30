@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for Astro, Island Architecture components, content collections, framework UI integrations, serverless deployment adapters, and developer tooling.
 
 Astro is an all-in-one web framework designed for content-driven websites, static site generation (SSG), and dynamic server-side rendering (SSR). Pioneering the "Islands Architecture," Astro renders HTML with zero client-side JavaScript by default, enabling selective hydration of UI framework components (React, Vue, Svelte, Solid) only when needed. This list is intended for frontend engineers, full-stack developers, content architects, and web performance leads.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -75,10 +75,10 @@ Language servers, linter plugins, VS Code extensions, and community template sta
 
 ## Related Awesome Lists
 
-- [Awesome Svelte](https://github.com/brandonhimpfen/awesome-svelte) — Svelte compiler tools, SvelteKit framework, and fine-grained reactivity.
-- [Awesome Vue](https://github.com/brandonhimpfen/awesome-vue) — Progressive framework tools, Nuxt engines, and Vue SFC ecosystem.
-- [Awesome React](https://github.com/brandonhimpfen/awesome-react) — Component frameworks, SSR engines, state management tools, and JSX ecosystems.
-- [Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
+- [Awesome Svelte](https://github.com/awelist/awesome-svelte) — Svelte compiler tools, SvelteKit framework, and fine-grained reactivity.
+- [Awesome Vue](https://github.com/awelist/awesome-vue) — Progressive framework tools, Nuxt engines, and Vue SFC ecosystem.
+- [Awesome React](https://github.com/awelist/awesome-react) — Component frameworks, SSR engines, state management tools, and JSX ecosystems.
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
 
 ## Contribute
 
